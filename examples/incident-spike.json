@@ -1,0 +1,12 @@
+[
+  {"minute": 0, "error_rate": 0.0005},
+  {"minute": 5, "error_rate": 0.0005},
+  {"minute": 10, "error_rate": 0.02},
+  {"minute": 15, "error_rate": 0.03},
+  {"minute": 20, "error_rate": 0.03},
+  {"minute": 30, "error_rate": 0.025},
+  {"minute": 45, "error_rate": 0.02},
+  {"minute": 60, "error_rate": 0.02},
+  {"minute": 90, "error_rate": 0.01},
+  {"minute": 120, "error_rate": 0.005}
+]

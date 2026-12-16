@@ -1,0 +1,32 @@
+apiVersion: sloburn/v1
+slo:
+  name: api-availability
+  service: checkout
+  objective: 99.9
+  window_days: 30
+  sli: http_success_rate
+  kind: availability
+  labels:
+    team: payments
+    tier: critical
+alerts:
+  - long_window: 1h
+    short_window: 5m
+    burn_rate: 14.4
+    severity: page
+    for: 2m
+  - long_window: 6h
+    short_window: 30m
+    burn_rate: 6
+    severity: page
+    for: 2m
+  - long_window: 1d
+    short_window: 2h
+    burn_rate: 3
+    severity: ticket
+    for: 15m
+  - long_window: 3d
+    short_window: 6h
+    burn_rate: 1
+    severity: ticket
+    for: 15m
